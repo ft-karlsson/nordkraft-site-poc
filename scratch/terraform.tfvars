@@ -7,9 +7,11 @@ controller_storage_gb = 30
 worker_plan           = "STARTER-4xCPU-8GB"
 worker_storage_gb     = 40
 
-# First milestone: controller and worker only. The worker keeps a public
-# interface (nothing admitted) until there is an egress server to go through.
-egress_enabled         = false
+# Second milestone: an egress server. Sandboxes leave through it only. The
+# worker keeps its public interface (nothing admitted) for one more step.
+egress_enabled         = true
+egress_plan            = "STARTER-1xCPU-2GB"
+egress_storage_gb      = 20
 worker_public_outbound = true
 
 # Who may reach SSH on the servers and WireGuard on the controller.
