@@ -1,0 +1,8 @@
+# Never committed: state (holds addresses and ids), everything a run produces
+# (keys, client configurations, inventory, logs), and provider downloads.
+out/
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+.DS_Store

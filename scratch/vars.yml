@@ -1,0 +1,11 @@
+---
+# What this installation runs. Defaults: nordkraft-deploy/ansible/playbooks/group_vars/all.yml
+
+nordkraft_source: tarball
+nordkraft_runtime: gvisor
+nordkraft_network: routed
+
+# Test users. Their key pairs are made by `make keys` and stay in out/keys.
+nordkraft_seed_users:
+  - { slot: 2, name: poc-user-2 }
+  - { slot: 3, name: poc-user-3 }
