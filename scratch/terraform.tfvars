@@ -2,9 +2,9 @@ name = "nk-scratch"
 zone = "fi-hel2"
 
 # Plan names from `make plans`. The disk size must be the one the plan comes with.
-controller_plan       = "SET-FROM-make-plans"
+controller_plan       = "STARTER-2xCPU-4GB"
 controller_storage_gb = 30
-worker_plan           = "SET-FROM-make-plans"
+worker_plan           = "STARTER-4xCPU-8GB"
 worker_storage_gb     = 40
 
 # First milestone: controller and worker only. The worker keeps a public
