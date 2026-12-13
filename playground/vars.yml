@@ -1,0 +1,14 @@
+---
+# What this installation runs. Defaults: nordkraft-deploy/ansible/playbooks/group_vars/all.yml
+
+# Released binaries, so the playground runs exactly what a tag says. Bump the
+# version here and run `make configure` to upgrade.
+nordkraft_source: release
+nordkraft_version: v0.4.1
+nordkraft_runtime: gvisor
+nordkraft_network: routed
+
+# Users created on the controller. Our own test user first; Papertrail's users
+# are added with their public keys in out/keys/<name>.pub.
+nordkraft_seed_users:
+  - { slot: 2, name: pg-user-2 }
